@@ -1,0 +1,14 @@
+﻿bin/
+obj/
+.state/
+logs/
+*.log
+*.state
+*.pdf
+.env*
+*secret*
+*.key
+*.user
+.vs/
+*.pfx
+appsettings*.json
